@@ -171,3 +171,5 @@ No license has been assigned yet. All rights are reserved by the project owner u
 **Built with React, TypeScript, and a focus on privacy.**
 
 **DocDrop — Your documents. Your privacy. Your control.**
+
+**Built by Janmejay Sahoo**
